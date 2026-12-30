@@ -1,0 +1,16 @@
+# Tested on Python 3.13.17 (Windows). Install with:
+#     python -m pip install -r requirements.txt
+#
+# Pinned rather than floated: the experiments in this repo report numeric
+# results (coverage, interval width, accuracy), so dependency numerics should
+# change only deliberately. Bump a pin and re-run the sweeps together.
+#
+# Direct dependencies only -- pip resolves joblib, pillow, threadpoolctl etc.
+# Nothing here is needed for pandas: mnist_experiment.py calls fetch_openml
+# with as_frame=False. IPython is NOT required; the only import of it is the
+# dead debug branch at oracle_cb/Semibandits.py:389.
+
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
